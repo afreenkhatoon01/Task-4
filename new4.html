@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Page - Filter & Sort</title>
+  <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+ <header>
+    ShopMingle
+  <span id="cartCount" style="background:rgb(26, 20, 20); color:rgb(16, 7, 7); padding:3px 8px; border-radius:50%; margin-left:10px;"></span>
+</header>
+  <section class="controls">
+    <div class="filter">
+      <h3>Filter by Category</h3>
+      <label><input type="radio" name="category" value="Electronics"> Electronics</label>
+      <label><input type="radio" name="category" value="Fashion"> Fashion</label>
+      <label><input type="radio" name="category" value="Home"> Home</label>
+      <label><input type="radio" name="category" value="" checked> All</label>
+
+      <h3>Filter by Price</h3>
+      <input type="range" id="priceRange" min="500" max="60000" step="500" value="60000">
+      <p>Max Price: <span id="priceValue">60000</span></p>
+    </div>
+    <div class="sort">
+      <h3>Sort Products</h3>
+      <select id="sortSelect">
+        <option value="">-- Select --</option>
+        <option value="priceLowHigh">Price: Low → High</option>
+        <option value="priceHighLow">Price: High → Low</option>
+        <option value="ratingHighLow">Rating: High → Low</option>
+      </select>
+    </div>
+  </section>
+  <section id="productGrid" class="grid"></section>
+  <script src="script4.js"></script>
+</body>
+</html>
